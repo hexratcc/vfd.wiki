@@ -1,6 +1,6 @@
 # Computational Fluid Dynamics (CFD)
 
-<p align="left">
+<p align="center">
   <img src="https://media.discordapp.net/attachments/1015250933204144178/1019618782899097662/unknown.png?width=1692&height=466" />
 </p>
 
@@ -8,7 +8,34 @@ CFD by itself is a branch of fluid mechanics that uses numerical analysis and da
 
 ## Navier-Stokes Equations
 
-Fluids are governed by the incompressible Navier-Stokes equations, which are most often formulated in the following way: 
+Fluids are governed by the incompressible Navier-Stokes equations, however, in order to understand them we need to know a little bit about how fluids work. 
 
-## ${\partial \vec{u} \over \partial t} + \vec{u} \times \nabla \vec{u} + {1 \over \rho} = \vec{g} + v \nabla \times \nabla \vec{u}$
+### Advection
 
+Advection is the process of transferring a property of our fluid (such as heat or velocity) via the circulation of movement of the fluid through the simulation domain.
+
+### Density
+
+Density is a parameter determining how far our particles can get apart from each other.
+
+### Viscosity 
+
+Viscosity is a parameter of our simulation determining the thickness and thinness of a given fluid, and how resistant to external effects it is. There are multiple commonly used viscosity model, however, the most frequently used one is dynamic viscosity (the other models include kinematic and apparent viscosities, note that we'll delve deeper into viscosity in a later section).
+
+<p align="center">
+  <img src="https://www.simscale.com/wp-content/uploads/2020/04/velocity-profile-pipe-1.png" />
+</p>
+
+Now we can finally take a look at the incompressible Navier-Stokes equations, the most common formulation looks like this:
+
+${\partial \vec{u} \over \partial t} + \vec{u} \times \nabla \vec{u} + {1 \over \rho} = \vec{g} + v \nabla \times \nabla \vec{u}$   (Acceleration = Advection + External force + Viscosity - Pressure)
+
+$\nabla \times \vec{u} = 0$ (Divergence has to be equal to 0 in order to enforce incompressibility)
+
+|Equation|Description|
+|-|-|
+|$\vec{u} = (x, y, z)$|**Velocity**  of the fluid $[m / s]$|
+|$\rho$|**Density** of the fluid $[Kg / m^{3} ]$|
+|$p = {\vec{F} \over A} $|**Pressure** exerted by the fluid $[Pa]$|
+|$\vec{g} = (x, y, z)$|**Gravitational force** applied to the fluid $[m/s^{-2}]$|
+|$v$|**Viscosity** of the fluid.|
