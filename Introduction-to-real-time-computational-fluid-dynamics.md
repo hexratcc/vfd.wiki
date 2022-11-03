@@ -60,7 +60,7 @@ Description
 $\vec{u} = (x, y, z)$
 </td>
 <td>
-**Velocity**  of the fluid $[m / s]$
+<b>Velocity</b>  of the fluid $[m / s]$
 </td>
 </tr>
 <tr>
@@ -68,7 +68,7 @@ $\vec{u} = (x, y, z)$
 $\rho$
 </td>
 <td>
-**Density** of the fluid $[Kg / m^{3} ]$
+<b>Density</b> of the fluid $[Kg / m^{3} ]$
 </td>
 </tr>
 <tr>
@@ -76,7 +76,7 @@ $\rho$
 $p = {\vec{F} \over A} $
 </td>
 <td>
-**Pressure** exerted by the fluid $[Pa]$
+<b>Pressure</b> exerted by the fluid $[Pa]$
 </td>
 </tr>
 <tr>
@@ -84,7 +84,7 @@ $p = {\vec{F} \over A} $
 $\vec{g} = (x, y, z)$
 </td>
 <td>
-**Gravitational force** applied to the fluid $[m/s^{-2}]$
+<b>Gravitational force</b> applied to the fluid $[m/s^{-2}]$
 </td>
 </tr>
 <tr>
@@ -92,7 +92,7 @@ $\vec{g} = (x, y, z)$
 $v$
 </td>
 <td>
-**Viscosity** of the fluid.
+<b>Viscosity</b> of the fluid.
 </td>
 </tr>
 </table>
