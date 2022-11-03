@@ -32,9 +32,9 @@ Viscosity is a property of our simulation that determines the thickness and thin
 
 Now we can finally take a look at the incompressible Navier-Stokes equations, the most common formulation looks like this:
 
-### ${\partial \vec{u} \over \partial t} + \vec{u} \times \nabla \vec{u} + {1 \over \rho} = \vec{g} + v \nabla \times \nabla \vec{u}$   (Acceleration = Advection + External force + Viscosity - Pressure)
+${\partial \vec{u} \over \partial t} + \vec{u} \times \nabla \vec{u} + {1 \over \rho} = \vec{g} + v \nabla \times \nabla \vec{u}$   (Acceleration = Advection + External force + Viscosity - Pressure)
 
-### $\nabla \times \vec{u} = 0$ (Divergence has to be equal to 0 in order to enforce incompressibility)
+$\nabla \times \vec{u} = 0$ (Divergence has to be equal to 0 in order to enforce incompressibility)
 
 <table>
 <thead>
