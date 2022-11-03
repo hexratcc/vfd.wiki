@@ -36,10 +36,118 @@ ${\partial \vec{u} \over \partial t} + \vec{u} \times \nabla \vec{u} + {1 \over 
 
 $\nabla \times \vec{u} = 0$ (Divergence has to be equal to 0 in order to enforce incompressibility)
 
-|Equation|Description|
-|-|-|
-|$\vec{u} = (x, y, z)$|**Velocity**  of the fluid $[m / s]$|
-|$\rho$|**Density** of the fluid $[Kg / m^{3} ]$|
-|$p = {\vec{F} \over A} $|**Pressure** exerted by the fluid $[Pa]$|
-|$\vec{g} = (x, y, z)$|**Gravitational force** applied to the fluid $[m/s^{-2}]$|
-|$v$|**Viscosity** of the fluid.|
+<table>
+<tr>
+<th align="center">
+<img width="600">
+<p> 
+<small>
+Equation
+</small>
+</p>
+</th>
+<th align="center">
+<img width="600">
+<p> 
+<small>
+Description
+</small>
+</p>
+</th>
+</tr>
+<tr>
+<td>
+$\vec{u} = (x, y, z)$
+</td>
+<td>
+**Velocity**  of the fluid $[m / s]$
+</td>
+</tr>
+<tr>
+<td>
+$\rho$
+</td>
+<td>
+**Density** of the fluid $[Kg / m^{3} ]$
+</td>
+</tr>
+<tr>
+<td>
+$p = {\vec{F} \over A} $
+</td>
+<td>
+**Pressure** exerted by the fluid $[Pa]$
+</td>
+</tr>
+<tr>
+<td>
+$\vec{g} = (x, y, z)$
+</td>
+<td>
+**Gravitational force** applied to the fluid $[m/s^{-2}]$
+</td>
+</tr>
+<tr>
+<td>
+$v$
+</td>
+<td>
+**Viscosity** of the fluid.
+</td>
+</tr>
+</table>
+
+This might seem a little complex at first, but we can refolmulate these equations and format them as a number of rules our simulation has the abide by, these rules look like this: 
+
+<table>
+<tr>
+<th align="center">
+<img width="600">
+<p> 
+<small>
+Rule
+</small>
+</p>
+</th>
+<th align="center">
+<img width="600">
+<p> 
+<small>
+Description
+</small>
+</p>
+</th>
+</tr>
+<tr>
+<td>
+Conservation of Energy
+</td>
+<td>
+The amount of energy in our fluid must remain the same over time (or at the very least not deviate by a large margin).
+</td>
+</tr>
+<tr>
+<td>
+Conservation of Mass
+</td>
+<td>
+The total mass of our fluid must remain the same over time (or at the very least not deviate by a large margin).
+</td>
+</tr>
+<tr>
+<td>
+Balance of Momentum
+</td>
+<td>
+The momentum of the fluid can only be changed by external force.
+</td>
+</tr>
+<tr>
+<td>
+Incompressibility
+</td>
+<td>
+The fluid's volume should never change on its own. ( $\nabla \times \vec{u} = 0$ )
+</td>
+</tr>
+</table>
