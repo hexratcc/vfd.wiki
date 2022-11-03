@@ -39,7 +39,7 @@ $\nabla \times \vec{u} = 0$ (Divergence has to be equal to 0 in order to enforce
 <table>
 <tr>
 <th align="center">
-<img width="600">
+<img width="600" height="1">
 <p> 
 <small>
 Equation
@@ -47,7 +47,7 @@ Equation
 </p>
 </th>
 <th align="center">
-<img width="600">
+<img width="600" height="1">
 <p> 
 <small>
 Description
@@ -102,7 +102,7 @@ This might seem a little complex at first, but we can refolmulate these equation
 <table>
 <tr>
 <th align="center">
-<img width="600">
+<img width="600" height="1">
 <p> 
 <small>
 Rule
@@ -110,7 +110,7 @@ Rule
 </p>
 </th>
 <th align="center">
-<img width="600">
+<img width="600" height="1">
 <p> 
 <small>
 Description
