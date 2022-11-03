@@ -37,24 +37,13 @@ ${\partial \vec{u} \over \partial t} + \vec{u} \times \nabla \vec{u} + {1 \over 
 $\nabla \times \vec{u} = 0$ (Divergence has to be equal to 0 in order to enforce incompressibility)
 
 <table>
+<thead>
 <tr>
-<th align="center">
-<img width="600" height="1">
-<p> 
-<small>
-Equation
-</small>
-</p>
-</th>
-<th align="center">
-<img width="600" height="1">
-<p> 
-<small>
-Description
-</small>
-</p>
-</th>
+<th width="608px">Equation</th>
+<th width="608px">Description</th>
 </tr>
+</thead>
+<tbody>
 <tr>
 <td>
 $\vec{u} = (x, y, z)$
@@ -95,35 +84,25 @@ $v$
 <b>Viscosity</b> of the fluid.
 </td>
 </tr>
+</tbody>
 </table>
 
 This might seem a little complex at first, but we can refolmulate these equations and format them as a number of rules our simulation has the abide by, these rules look like this: 
 
 <table>
+<thead>
 <tr>
-<th align="center">
-<img width="600" height="1">
-<p> 
-<small>
-Rule
-</small>
-</p>
-</th>
-<th align="center">
-<img width="600" height="1">
-<p> 
-<small>
-Description
-</small>
-</p>
-</th>
+<th width="608px">Rule</th>
+<th width="608px">Description</th>
 </tr>
+</thead>
+<tbody>
 <tr>
 <td>
 Conservation of Energy
 </td>
 <td>
-The amount of energy in our fluid must remain the same over time (or at the very least not deviate by a large margin).
+The amount of energy in our fluid must remain the same over time (or at the very least not deviate by a large margin). 
 </td>
 </tr>
 <tr>
@@ -150,4 +129,5 @@ Incompressibility
 The fluid's volume should never change on its own. ( $\nabla \times \vec{u} = 0$ )
 </td>
 </tr>
+</tbody>
 </table>
