@@ -8,11 +8,15 @@ CFD by itself is a branch of fluid mechanics that uses numerical analysis and da
 
 ## Navier-Stokes Equations
 
-Fluids are governed by the incompressible Navier-Stokes equations, however, in order to understand them we need to know a little bit about how fluids work. 
+Fluids are governed by the incompressible Navier-Stokes equations, however, in order to understand them we need to know a little bit more about how fluids work and what their properties look like. 
 
 ### Advection
 
-Advection is the process of transferring a property of our fluid (such as heat or velocity) via the circulation of movement of the fluid through the simulation domain.
+Advection is the process of transferring a property of our fluid (such as heat or velocity) via the circulation of movement of the fluid through the simulation domain. Keep in mind that the individual properties affect eachother at the same time.
+
+### Divergence
+
+Since we're not using numerical methods, but their approximations we have to keep in mind that there is a growing difference between the approximated and real, numerically-calculated values - divergence. In most cases we only attempt to minimize divergence through increasing the accuracy of our approximations, however, there is also another method - removing divergence altogether (see DFSPH for more info), which substantially increases the stability of the resulting simulation. 
 
 ### Density
 
