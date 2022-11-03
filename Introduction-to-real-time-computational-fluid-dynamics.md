@@ -20,7 +20,7 @@ Density is a parameter determining how far our particles can get apart from each
 
 ### Viscosity 
 
-Viscosity is a parameter of our simulation determining the thickness and thinness of a given fluid, and how resistant to external effects it is. There are multiple commonly used viscosity model, however, the most frequently used one is dynamic viscosity (the other models include kinematic and apparent viscosities, note that we'll delve deeper into viscosity in a later section).
+Viscosity is a property of our simulation that determines the thickness and thinness of a given fluid, and how resistant to external granular forces it is. There are multiple commonly used viscosity models, however, the most frequently used one is dynamic viscosity (the other models include kinematic and apparent viscosities, note that we'll delve deeper into viscosity in a later section). An example of a highly viscous fluid would be honey or oil, while a fluid with lower viscosity would be water.
 
 <p align="center">
   <img src="https://www.simscale.com/wp-content/uploads/2020/04/velocity-profile-pipe-1.png" />
