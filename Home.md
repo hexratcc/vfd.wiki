@@ -16,7 +16,7 @@ If the repository was cloned non-recursively previously, use `git submodule upda
 <ins>**4. Configuring the dependencies:**</ins>   
 Run the [Setup.bat](https://github.com/Goubermouche/FluidEngine/blob/master/Setup.bat) file found in the root directory. This will create project files for VS2022.
 
-## Acknoledgements
+## Acknowledgements
 - Implementation of the DFSPH simulator is largely based off of [SPlisHSPlasH](https://github.com/InteractiveComputerGraphics/SPlisHSPlasH).   
 
 The project currently implements techniques from the following publications: 
